@@ -42,21 +42,6 @@ class MuhammadMujtaba:
 
 ---
 
-## 🧩 How Job Market Intelligence Works
-
-```mermaid
-flowchart LR
-    S["30+ job sources"] --> C["1. Collectors<br/>rate limits, retries, robots.txt"]
-    C --> N["2. Normalize + dedupe<br/>URL hash and content hash"]
-    N --> K["3. Skill extraction<br/>taxonomy + regex"]
-    K --> L["4. Classification<br/>local classifier, Groq fallback"]
-    L --> A["Weekly analytics<br/>and web app"]
-```
-
-Collectors write to a **buffer database**. On a schedule (at most every 12 hours) the buffer is merged into the standby database and the two swap roles, so the website always reads from a database that is not being written to.
-
----
-
 ## 🛠️ Tech Stack
 
 <div align="center">
